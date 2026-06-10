@@ -1,0 +1,25 @@
+# Credentials — NEVER commit these
+.env
+*.env
+.env.*
+
+# Report output (optional — include if you want to show results)
+report.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp

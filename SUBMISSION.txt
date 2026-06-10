@@ -1,0 +1,24 @@
+SUBMISSION — BetterWay Candidate Evaluation Skill
+===================================================
+
+Loom video (≤5 min):
+  [INSERT YOUR LOOM LINK HERE]
+  Covers: what the skill does, how it was built, what I learned,
+          difficulties encountered, and analysis of results.
+
+Notion report (published):
+  [INSERT YOUR NOTION PAGE URL HERE]
+  30 candidates evaluated against Integration Developer (Job A)
+  and Business Systems Analyst (Job B) roles.
+
+Time invested:
+  [INSERT TOTAL HOURS HERE]
+
+---
+
+Notes for Pablo:
+  - See agent.md for complete run instructions
+  - See docs/notion-mcp-setup.md for Notion MCP configuration
+  - No API keys or credentials are stored in this repo
+  - Tested with the sample-pack included in the repo root
+  - The skill is generic — works with any job PDFs and candidate PDFs

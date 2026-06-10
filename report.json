@@ -1,0 +1,3040 @@
+{
+  "meta": {
+    "generated_at": "2026-06-10T00:39:49Z",
+    "total_candidates": 30,
+    "job_a_label": "job-a-integration-developer-oracle-ebs",
+    "job_b_label": "job-b-business-systems-analyst-oracle-ebs",
+    "summary": {
+      "fit_both": 5,
+      "fit_job_a_only": 3,
+      "fit_job_b_only": 9,
+      "fit_neither": 13
+    }
+  },
+  "priority_order": [
+    {
+      "candidate_name": "Alejandro Pereira Vázquez",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Consulting Solution Director at Oracle-NetSuite",
+      "years_experience": 24,
+      "key_skills": [
+        "Oracle E-Business Suite",
+        "ERP",
+        "Enterprise Resource Planning"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Strong background in Oracle ERP systems",
+            "Experience with Oracle E-Business Suite",
+            "Understanding of LATAM market federal regulations"
+          ],
+          "gaps": [
+            "Limited experience with Oracle Integration Cloud",
+            "No direct experience with SOA / WebLogic"
+          ],
+          "summary": "Alejandro has a strong background in Oracle ERP systems and experience with Oracle E-Business Suite, making him a good fit for the Integration Developer role. However, he may require additional training on Oracle Integration Cloud and SOA / WebLogic."
+        },
+        "job_b": {
+          "score": 90,
+          "fit": true,
+          "strengths": [
+            "Strong Oracle EBS R12 expertise",
+            "Experience with EBS upgrade cycles",
+            "Understanding of LATAM market federal regulations"
+          ],
+          "gaps": [
+            "No direct experience with JIRA or Confluence"
+          ],
+          "summary": "Alejandro has strong Oracle EBS R12 expertise and experience with EBS upgrade cycles, making him a strong fit for the Business Systems Analyst role. He also has a good understanding of LATAM market federal regulations, which is a plus."
+        }
+      },
+      "overall_fit": "both",
+      "priority_rank_hint": 5,
+      "contact_note": "Alejandro's strong background in Oracle ERP systems and experience with Oracle E-Business Suite make him a high-priority candidate to contact for both roles.",
+      "candidate_id": "candidate-01"
+    },
+    {
+      "candidate_name": "Pablo Ibáñez Cantera",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Professional Freelancer",
+      "years_experience": 20,
+      "key_skills": [
+        "Oracle eBS",
+        "PL/SQL",
+        "Java",
+        "Oracle Forms"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Strong Oracle eBS expertise",
+            "Experience with PL/SQL and Java",
+            "Hands-on experience with Oracle Forms and customizations"
+          ],
+          "gaps": [
+            "Limited experience with Oracle Integration Cloud and SOA/WebLogic",
+            "No direct experience with ETL using Matillion or data integration with Snowflake"
+          ],
+          "summary": "Pablo has strong Oracle eBS expertise and experience with PL/SQL and Java, making him a good fit for the Integration Developer role. However, he lacks direct experience with Oracle Integration Cloud and SOA/WebLogic, which may require additional training."
+        },
+        "job_b": {
+          "score": 90,
+          "fit": true,
+          "strengths": [
+            "Strong Oracle eBS expertise",
+            "Experience with Financials modules and customizations",
+            "Excellent problem-solving and communication skills"
+          ],
+          "gaps": [
+            "Limited experience with JIRA and Confluence",
+            "No direct experience with Salesforce, SAP Hybris, or Inspyrus"
+          ],
+          "summary": "Pablo has extensive experience with Oracle eBS, particularly in Financials modules, and has excellent problem-solving and communication skills, making him a strong fit for the Business Systems Analyst role. He may need to learn JIRA and Confluence, but his overall skills and experience make him a top candidate."
+        }
+      },
+      "overall_fit": "both",
+      "priority_rank_hint": 5,
+      "contact_note": "Pablo's strong Oracle eBS expertise and excellent problem-solving skills make him a top candidate for both roles, and he should be contacted immediately to discuss opportunities.",
+      "candidate_id": "candidate-28"
+    },
+    {
+      "candidate_name": "Sebastián Roselló Pintos",
+      "location": "Uruguay",
+      "current_title": "Analyst Programmer",
+      "years_experience": 25,
+      "key_skills": [
+        "Oracle",
+        "Peoplesoft",
+        "ERP"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Strong Oracle EBS experience",
+            "Experience with integration projects"
+          ],
+          "gaps": [
+            "Limited experience with Oracle Integration Cloud",
+            "No experience with SOA/WebLogic"
+          ],
+          "summary": "Sebastián has strong Oracle EBS experience and a background in integration projects, making him a good fit for the Integration Developer role. However, he may need training on Oracle Integration Cloud and SOA/WebLogic."
+        },
+        "job_b": {
+          "score": 90,
+          "fit": true,
+          "strengths": [
+            "Strong Oracle EBS expertise",
+            "Experience with business systems analysis"
+          ],
+          "gaps": [
+            "No experience with JIRA or Confluence",
+            "Limited experience with Salesforce or SAP Hybris"
+          ],
+          "summary": "Sebastián has strong Oracle EBS expertise and a background in business systems analysis, making him a strong fit for the Business Systems Analyst role. He may need training on JIRA, Confluence, and other tools, but his overall experience and skills make him a good candidate."
+        }
+      },
+      "overall_fit": "both",
+      "priority_rank_hint": 4,
+      "contact_note": "Sebastián's strong Oracle EBS experience and business systems analysis background make him a good candidate for both roles, and he should be contacted to discuss his qualifications and interests further.",
+      "candidate_id": "candidate-22"
+    },
+    {
+      "candidate_name": "Lucía Fernández Méndez",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Director en Innova Nexo",
+      "years_experience": 14,
+      "key_skills": [
+        "Oracle Database",
+        "Oracle E-Business Suite",
+        "Scrum",
+        "Unix"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 70,
+          "fit": true,
+          "strengths": [
+            "Oracle Database expertise",
+            "experience with Oracle E-Business Suite",
+            "strong technical background"
+          ],
+          "gaps": [
+            "limited experience with Oracle Integration Cloud",
+            "no direct experience with SOA/WebLogic"
+          ],
+          "summary": "Lucía has a strong technical background and experience with Oracle E-Business Suite, but may require additional training on Oracle Integration Cloud and SOA/WebLogic."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "strong Oracle E-Business Suite expertise",
+            "experience with business systems analysis",
+            "bilingual proficiency"
+          ],
+          "gaps": [
+            "no direct experience with EBS upgrade cycles",
+            "limited experience with JIRA and Confluence"
+          ],
+          "summary": "Lucía has a strong background in Oracle E-Business Suite and business systems analysis, making her a good fit for this role, but may require additional training on EBS upgrade cycles and Agile tools."
+        }
+      },
+      "overall_fit": "both",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Lucía to discuss her interest in both roles and assess her availability for immediate start.",
+      "candidate_id": "candidate-02"
+    },
+    {
+      "candidate_name": "Rohan Iyer Subramaniam",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Oracle Techno Functional Consultant",
+      "years_experience": 5,
+      "key_skills": [
+        "Oracle EBS",
+        "Oracle SCM",
+        "PL/SQL",
+        "SQL"
+      ],
+      "languages": [
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 70,
+          "fit": true,
+          "strengths": [
+            "Oracle EBS experience",
+            "PL/SQL skills",
+            "experience with Oracle modules"
+          ],
+          "gaps": [
+            "limited experience with Oracle Integration Cloud",
+            "no mention of Java, JSON, or Python skills"
+          ],
+          "summary": "Rohan has a strong background in Oracle EBS and PL/SQL, but may require additional training on Oracle Integration Cloud and other technical skills required for the role."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Oracle EBS expertise",
+            "experience with Oracle modules",
+            "strong problem-solving skills"
+          ],
+          "gaps": [
+            "limited experience with EBS upgrade cycles",
+            "no mention of JIRA or Confluence experience"
+          ],
+          "summary": "Rohan has a strong foundation in Oracle EBS and functional expertise, making him a good fit for the Business Systems Analyst role, but may need to develop skills in EBS upgrade cycles and Agile project management tools."
+        }
+      },
+      "overall_fit": "both",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Rohan to discuss his interest in both roles and assess his willingness to develop additional skills required for each position.",
+      "candidate_id": "candidate-17"
+    },
+    {
+      "candidate_name": "Joaquín Salgado Núñez",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Integration Engineer",
+      "years_experience": 18,
+      "key_skills": [
+        "Oracle",
+        "PL/SQL",
+        "JavaScript",
+        "SQL",
+        "XML"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Strong Oracle expertise",
+            "Experience with integration development",
+            "PL/SQL skills"
+          ],
+          "gaps": [
+            "Limited experience with Oracle Integration Cloud",
+            "No direct experience with SOA/WebLogic"
+          ],
+          "summary": "Joaquín has strong Oracle expertise and experience with integration development, making him a good fit for the Integration Developer role. However, he may need some training on Oracle Integration Cloud and SOA/WebLogic."
+        },
+        "job_b": {
+          "score": 60,
+          "fit": false,
+          "strengths": [
+            "Strong Oracle expertise",
+            "Experience with database administration"
+          ],
+          "gaps": [
+            "Limited experience with business analysis",
+            "No direct experience with EBS upgrade cycles"
+          ],
+          "summary": "Joaquín has strong Oracle expertise, but his experience is more focused on technical roles, making him a less strong fit for the Business Systems Analyst role. He may need to develop his business analysis skills and experience with EBS upgrade cycles."
+        }
+      },
+      "overall_fit": "job_a_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Joaquín to discuss the Integration Developer role and assess his interest in the position, as well as his availability to start.",
+      "candidate_id": "candidate-07"
+    },
+    {
+      "candidate_name": "Camila Etcheverry Soto",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Integration Engineer | Software Developer",
+      "years_experience": 5,
+      "key_skills": [
+        "Integration Engineering",
+        "Mulesoft",
+        "Dell Boomi",
+        "JavaScript",
+        "SQL",
+        "AWS CloudFormation"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 70,
+          "fit": true,
+          "strengths": [
+            "Integration development experience",
+            "Strong technical skills",
+            "Bilingual proficiency"
+          ],
+          "gaps": [
+            "Limited Oracle EBS experience",
+            "No direct experience with Oracle Integration Cloud"
+          ],
+          "summary": "Camila has a strong background in integration development and technical skills, but limited experience with Oracle EBS and Oracle Integration Cloud. With some training, she could be a good fit for this role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Technical skills",
+            "Bilingual proficiency"
+          ],
+          "gaps": [
+            "Limited business analysis experience",
+            "No direct experience with Oracle EBS R12",
+            "No experience with EBS upgrade cycles"
+          ],
+          "summary": "Camila lacks the business analysis experience and Oracle EBS R12 expertise required for this role. She may not be the best fit for this position."
+        }
+      },
+      "overall_fit": "job_a_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Camila to discuss her interest in the Integration Developer role and assess her willingness to learn Oracle EBS and Oracle Integration Cloud.",
+      "candidate_id": "candidate-08"
+    },
+    {
+      "candidate_name": "Valentina Acosta Romero",
+      "location": "Uruguay",
+      "current_title": "Integration Developer",
+      "years_experience": 7,
+      "key_skills": [
+        "Java",
+        "SQL",
+        "Oracle Database",
+        "WebSphere MQ",
+        "IBM Integration Bus",
+        "Git",
+        "JIRA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 70,
+          "fit": true,
+          "strengths": [
+            "Java",
+            "SQL",
+            "Oracle Database",
+            "integration development experience"
+          ],
+          "gaps": [
+            "Oracle Integration Cloud",
+            "SOA / WebLogic",
+            "Advanced PL/SQL",
+            "LATAM market federal regulations"
+          ],
+          "summary": "Valentina has relevant experience in integration development and strong technical skills, but lacks specific experience with Oracle Integration Cloud and SOA / WebLogic."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "customer support experience",
+            "problem-solving skills"
+          ],
+          "gaps": [
+            "Oracle EBS R12 expertise",
+            "EBS upgrade cycles",
+            "business systems analysis experience"
+          ],
+          "summary": "Valentina lacks strong Oracle EBS R12 expertise and business systems analysis experience, making her a less suitable fit for this role."
+        }
+      },
+      "overall_fit": "job_a_only",
+      "priority_rank_hint": 3,
+      "contact_note": "Reach out to Valentina to discuss her interest in the Integration Developer role and assess her potential to learn and adapt to the required technologies.",
+      "candidate_id": "candidate-06"
+    },
+    {
+      "candidate_name": "Tomás Iglesias Rivero",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Accounts Payable Analyst",
+      "years_experience": 9,
+      "key_skills": [
+        "Oracle EBS",
+        "Accounts Payable",
+        "Power BI",
+        "Python",
+        "SQL"
+      ],
+      "languages": [
+        "Spanish",
+        "English",
+        "Portuguese"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Oracle EBS experience",
+            "LATAM market knowledge"
+          ],
+          "gaps": [
+            "lack of integration development experience",
+            "no exposure to Oracle Integration Cloud",
+            "limited technical expertise"
+          ],
+          "summary": "Tomás has strong Oracle EBS experience, but lacks the technical skills and integration development experience required for this role."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Oracle EBS expertise",
+            "accounts payable experience",
+            "bilingual proficiency",
+            "LATAM market knowledge"
+          ],
+          "gaps": [
+            "limited experience with EBS upgrade cycles",
+            "no experience with JIRA or Confluence"
+          ],
+          "summary": "Tomás has strong Oracle EBS expertise and accounts payable experience, making him a good fit for this role, but may require some training on specific tools and systems."
+        }
+      },
+      "overall_fit": "job_b_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Tomás to discuss the Business Systems Analyst role and assess his interest in the position, highlighting the opportunities for growth and development within the company.",
+      "candidate_id": "candidate-09"
+    },
+    {
+      "candidate_name": "Renata Cabral Brizuela",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Oracle Senior Consultant",
+      "years_experience": 15,
+      "key_skills": [
+        "Oracle EBS",
+        "Project Management",
+        "SQL",
+        "Oracle Database"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Oracle EBS experience",
+            "Project Management skills"
+          ],
+          "gaps": [
+            "Lack of integration development experience",
+            "No exposure to Oracle Integration Cloud",
+            "Limited technical expertise in Java, JSON, Python, and Unix Shell scripting"
+          ],
+          "summary": "Renata has strong Oracle EBS experience, but lacks the required integration development skills and technical expertise for this role."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Strong Oracle EBS expertise",
+            "Project Management experience",
+            "Bilingual proficiency"
+          ],
+          "gaps": [
+            "Limited experience with EBS upgrade cycles",
+            "No direct experience with JIRA, Confluence, or Salesforce"
+          ],
+          "summary": "Renata has a strong background in Oracle EBS and project management, making her a good fit for this Business Systems Analyst role."
+        }
+      },
+      "overall_fit": "job_b_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Renata to discuss the Business Systems Analyst opportunity, highlighting her relevant Oracle EBS experience and project management skills.",
+      "candidate_id": "candidate-10"
+    },
+    {
+      "candidate_name": "Bruno Olivera Suárez",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Senior Software Implementation Consultant",
+      "years_experience": 17,
+      "key_skills": [
+        "Oracle EBS",
+        "Sistemas de planificación de recursos empresariales",
+        "Presales"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "experience with Oracle EBS",
+            "strong understanding of business processes"
+          ],
+          "gaps": [
+            "lack of experience with Oracle Integration Cloud",
+            "limited technical expertise in areas like Java, JSON, and Unix Shell scripting"
+          ],
+          "summary": "Bruno has experience with Oracle EBS, but lacks the technical expertise required for the Integration Developer role, particularly in areas like Oracle Integration Cloud and advanced PL/SQL."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "strong Oracle EBS expertise",
+            "experience with business process optimization",
+            "bilingual proficiency"
+          ],
+          "gaps": [
+            "limited experience with EBS upgrade cycles",
+            "no direct experience with JIRA or Confluence"
+          ],
+          "summary": "Bruno has a strong background in Oracle EBS and business process optimization, making him a good fit for the Business Systems Analyst role, although he may need some training on specific tools like JIRA and Confluence."
+        }
+      },
+      "overall_fit": "job_b_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Bruno to discuss the Business Systems Analyst role and explore how his Oracle EBS expertise can be leveraged to support business operations and innovation.",
+      "candidate_id": "candidate-11"
+    },
+    {
+      "candidate_name": "Pilar Mendoza Castellanos",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Administration | Planning & Analyst",
+      "years_experience": 10,
+      "key_skills": [
+        "Oracle Financials",
+        "Essbase",
+        "Microsoft Excel",
+        "Microsoft Power BI"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Oracle Financials experience",
+            "bilingual proficiency"
+          ],
+          "gaps": [
+            "lack of integration development experience",
+            "no exposure to Oracle Integration Cloud",
+            "limited technical expertise"
+          ],
+          "summary": "Pilar has some relevant experience with Oracle Financials, but lacks the technical expertise and integration development experience required for the role."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Oracle Financials experience",
+            "bilingual proficiency",
+            "strong analytical skills"
+          ],
+          "gaps": [
+            "limited experience with EBS upgrade cycles",
+            "no experience with JIRA or Confluence"
+          ],
+          "summary": "Pilar has a strong background in Oracle Financials and analytical skills, making her a good fit for the Business Systems Analyst role, although she may need some training on specific tools and systems."
+        }
+      },
+      "overall_fit": "job_b_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Pilar to discuss the Business Systems Analyst role and how her skills and experience align with the position.",
+      "candidate_id": "candidate-12"
+    },
+    {
+      "candidate_name": "Florencia Cardozo Lema",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Director, Strategic Marketing",
+      "years_experience": 15,
+      "key_skills": [
+        "Oracle EBS",
+        "Project Management",
+        "Product Management"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Oracle EBS experience",
+            "project management skills"
+          ],
+          "gaps": [
+            "lack of integration development experience",
+            "no experience with Oracle Integration Cloud"
+          ],
+          "summary": "Florencia has experience with Oracle EBS, but lacks the technical expertise required for an integration development role, such as experience with Oracle Integration Cloud and SOA/WebLogic."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Oracle EBS experience",
+            "project management skills",
+            "business analysis skills"
+          ],
+          "gaps": [
+            "no experience with EBS upgrade cycles",
+            "limited knowledge of LATAM market federal regulations"
+          ],
+          "summary": "Florencia has a strong background in Oracle EBS and project management, making her a good fit for a Business Systems Analyst role, although she may need some training on EBS upgrade cycles and LATAM market regulations."
+        }
+      },
+      "overall_fit": "job_b_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Florencia to discuss the Business Systems Analyst role and how her skills and experience align with the position.",
+      "candidate_id": "candidate-14"
+    },
+    {
+      "candidate_name": "Federico Larrosa Ventura",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Functional Leader",
+      "years_experience": 8,
+      "key_skills": [
+        "SQL",
+        "Business Analysis",
+        "Team Leadership"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "SQL",
+            "Team Leadership"
+          ],
+          "gaps": [
+            "Oracle Integration Cloud",
+            "SOA / WebLogic",
+            "Advanced PL/SQL",
+            "Java, JSON, Python",
+            "Unix Shell scripting",
+            "JDeveloper",
+            "GitHub"
+          ],
+          "summary": "Federico has some relevant skills like SQL and team leadership, but lacks experience in Oracle EBS integrations, Oracle Integration Cloud, and other required technical skills."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Business Analysis",
+            "Team Leadership",
+            "SQL",
+            "Oracle EBS functional knowledge"
+          ],
+          "gaps": [
+            "EBS upgrade cycles",
+            "JIRA",
+            "Confluence",
+            "Salesforce, SAP Hybris, Concur, Inspyrus"
+          ],
+          "summary": "Federico has strong business analysis and team leadership skills, and some experience with Oracle EBS, making him a good fit for the Business Systems Analyst role."
+        }
+      },
+      "overall_fit": "job_b_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Federico to discuss the Business Systems Analyst role and explore how his skills and experience align with the position.",
+      "candidate_id": "candidate-15"
+    },
+    {
+      "candidate_name": "Andrés Saravia Núñez",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Consultor Especialista en Contabilidad, Finanzas, Proyectos de inversión, Fusiones y Adquisiciones, Automatización de procesos",
+      "years_experience": 16,
+      "key_skills": [
+        "Oracle E-Business Suite",
+        "ERP SAP",
+        "Accounting",
+        "Process Automation",
+        "Team Leadership"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Oracle E-Business Suite experience",
+            "process automation skills"
+          ],
+          "gaps": [
+            "lack of integration development experience",
+            "limited technical expertise in Oracle Integration Cloud, SOA, and Java"
+          ],
+          "summary": "Andrés has experience with Oracle E-Business Suite, but lacks the technical skills required for the Integration Developer role, such as Oracle Integration Cloud and Java expertise."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Oracle E-Business Suite expertise",
+            "financial management experience",
+            "team leadership skills"
+          ],
+          "gaps": [
+            "limited experience with EBS upgrade cycles",
+            "no direct experience with JIRA or Confluence"
+          ],
+          "summary": "Andrés has strong Oracle E-Business Suite expertise and financial management experience, making him a good fit for the Business Systems Analyst role, although he may need some training on EBS upgrade cycles and Agile tools."
+        }
+      },
+      "overall_fit": "job_b_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Andrés to discuss the Business Systems Analyst role and explore how his Oracle E-Business Suite expertise can be leveraged to support the company's operations.",
+      "candidate_id": "candidate-18"
+    },
+    {
+      "candidate_name": "Hernán Lacuesta Bordoni",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Foreign Trade Department",
+      "years_experience": 15,
+      "key_skills": [
+        "Oracle E-Business Suite",
+        "Supplier Management",
+        "Data Analysis",
+        "Process Improvement"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Oracle E-Business Suite experience",
+            "supply chain knowledge"
+          ],
+          "gaps": [
+            "lack of integration development experience",
+            "no exposure to Oracle Integration Cloud",
+            "limited technical expertise"
+          ],
+          "summary": "Hernán has some relevant experience with Oracle EBS, but lacks the technical skills and integration development experience required for this role."
+        },
+        "job_b": {
+          "score": 80,
+          "fit": true,
+          "strengths": [
+            "Oracle E-Business Suite expertise",
+            "supply chain knowledge",
+            "strong analytical skills"
+          ],
+          "gaps": [
+            "limited experience with EBS upgrade cycles",
+            "no experience with JIRA or Confluence"
+          ],
+          "summary": "Hernán has strong Oracle EBS experience and analytical skills, making him a good fit for this Business Systems Analyst role, although some additional training may be required."
+        }
+      },
+      "overall_fit": "job_b_only",
+      "priority_rank_hint": 4,
+      "contact_note": "Reach out to Hernán to discuss the Business Systems Analyst role and assess his interest in the position, highlighting the opportunities for growth and development within the company.",
+      "candidate_id": "candidate-26"
+    },
+    {
+      "candidate_name": "Diego Martínez Castro",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Project Director",
+      "years_experience": 15,
+      "key_skills": [
+        "Java",
+        "PL/SQL",
+        "SQL",
+        "Oracle E-Business Suite"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "PL/SQL",
+            "Oracle E-Business Suite"
+          ],
+          "gaps": [
+            "Oracle Integration Cloud",
+            "SOA / WebLogic",
+            "Unix Shell scripting",
+            "JDeveloper",
+            "GitHub"
+          ],
+          "summary": "Diego has some relevant technical skills, but lacks experience in Oracle Integration Cloud, SOA / WebLogic, and other required technologies, making him a poor fit for this role."
+        },
+        "job_b": {
+          "score": 70,
+          "fit": true,
+          "strengths": [
+            "Oracle E-Business Suite",
+            "PL/SQL",
+            "SQL",
+            "customer service",
+            "communication"
+          ],
+          "gaps": [
+            "EBS upgrade cycles",
+            "JIRA",
+            "Confluence",
+            "Salesforce"
+          ],
+          "summary": "Diego has a strong background in Oracle E-Business Suite and relevant technical skills, making him a good fit for this role, although he may need some training on specific tools and systems."
+        }
+      },
+      "overall_fit": "job_b_only",
+      "priority_rank_hint": 3,
+      "contact_note": "Reach out to Diego to discuss his interest in the Business Systems Analyst role and assess his willingness to learn new tools and systems.",
+      "candidate_id": "candidate-03"
+    },
+    {
+      "candidate_name": "Sofía Rodríguez Bermúdez",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Founder at KinergyLabs",
+      "years_experience": 18,
+      "key_skills": [
+        "Java",
+        "J2EE",
+        "Oracle EBS",
+        "Integration Development",
+        "Software Architecture"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Strong technical background",
+            "Experience with Java and software development"
+          ],
+          "gaps": [
+            "Lack of direct experience with Oracle EBS integrations",
+            "No experience with Oracle Integration Cloud (OIC)"
+          ],
+          "summary": "Sofía has a strong technical background, but lacks direct experience with Oracle EBS integrations and Oracle Integration Cloud (OIC), making her a less strong fit for this role."
+        },
+        "job_b": {
+          "score": 60,
+          "fit": false,
+          "strengths": [
+            "Strong technical background",
+            "Experience with software development and architecture"
+          ],
+          "gaps": [
+            "Lack of direct experience with Oracle EBS",
+            "No experience with EBS upgrade cycles"
+          ],
+          "summary": "Sofía has a strong technical background, but lacks direct experience with Oracle EBS and EBS upgrade cycles, making her a moderate fit for this role."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 3,
+      "contact_note": "Approach Sofía to discuss potential opportunities, but prioritize other candidates with more direct experience with Oracle EBS.",
+      "candidate_id": "candidate-04"
+    },
+    {
+      "candidate_name": "Mateo Silva Cabrera",
+      "location": "Salto, Uruguay",
+      "current_title": "Integration Engineer",
+      "years_experience": 8,
+      "key_skills": [
+        "Java",
+        "APIs",
+        "SQL",
+        "API Gateways"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 60,
+          "fit": false,
+          "strengths": [
+            "Java",
+            "APIs",
+            "SQL"
+          ],
+          "gaps": [
+            "Oracle EBS R12 expertise",
+            "Oracle Integration Cloud",
+            "SOA/WebLogic"
+          ],
+          "summary": "Mateo has some relevant technical skills, but lacks specific experience with Oracle EBS R12 and Oracle Integration Cloud, making him a less strong fit for this role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "problem-solving",
+            "communication"
+          ],
+          "gaps": [
+            "Oracle EBS R12 expertise",
+            "Business Systems Analyst experience",
+            "EBS upgrade cycles"
+          ],
+          "summary": "Mateo's background is more technical and lacks the specific Business Systems Analyst experience and Oracle EBS R12 expertise required for this role."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 2,
+      "contact_note": "Mateo may be a good candidate for future technical roles, but currently lacks the specific experience required for these positions.",
+      "candidate_id": "candidate-05"
+    },
+    {
+      "candidate_name": "Ignacio Barreto Aldana",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Oracle Techno-Functional Consultant",
+      "years_experience": 3,
+      "key_skills": [
+        "Oracle E-Business Suite",
+        "Oracle Database",
+        "PL/SQL",
+        "Oracle SQL Developer"
+      ],
+      "languages": [
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Oracle E-Business Suite experience",
+            "PL/SQL skills"
+          ],
+          "gaps": [
+            "lack of integration development experience",
+            "no exposure to Oracle Integration Cloud",
+            "limited knowledge of LATAM market federal regulations"
+          ],
+          "summary": "Ignacio has some relevant technical skills, but lacks experience in integration development and Oracle Integration Cloud, making him a less strong fit for this role."
+        },
+        "job_b": {
+          "score": 60,
+          "fit": false,
+          "strengths": [
+            "Oracle E-Business Suite experience",
+            "technical consulting background"
+          ],
+          "gaps": [
+            "limited business systems analysis experience",
+            "no experience with EBS upgrade cycles",
+            "no knowledge of Brazil tax regulations"
+          ],
+          "summary": "Ignacio has a good foundation in Oracle E-Business Suite, but needs more experience in business systems analysis and EBS upgrade cycles to be a strong fit for this role."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 2,
+      "contact_note": "Reach out to Ignacio to discuss potential training or development opportunities to enhance his skills and fit for either role.",
+      "candidate_id": "candidate-13"
+    },
+    {
+      "candidate_name": "Manuela Posadas Quintero",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Accounting Manager",
+      "years_experience": 1,
+      "key_skills": [
+        "Accounting",
+        "Financial Analysis",
+        "Oracle E-Business Suite",
+        "Payroll Processing"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Oracle E-Business Suite experience"
+          ],
+          "gaps": [
+            "Lack of integration development experience",
+            "No exposure to Oracle Integration Cloud",
+            "Limited technical expertise"
+          ],
+          "summary": "Manuela has some experience with Oracle E-Business Suite, but lacks the technical expertise and integration development experience required for the role."
+        },
+        "job_b": {
+          "score": 60,
+          "fit": false,
+          "strengths": [
+            "Oracle E-Business Suite experience",
+            "Financial analysis skills"
+          ],
+          "gaps": [
+            "Limited experience as a Business Systems Analyst",
+            "No experience with EBS upgrade cycles"
+          ],
+          "summary": "Manuela has some relevant experience with Oracle E-Business Suite and financial analysis, but lacks the specific experience and skills required for a Business Systems Analyst role."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 2,
+      "contact_note": "Manuela may be a good candidate for future opportunities, but requires additional training and experience to be considered for these roles.",
+      "candidate_id": "candidate-16"
+    },
+    {
+      "candidate_name": "Beatriz Otero Sandoval",
+      "location": "Montevideo, Uruguay",
+      "current_title": "ERP Business Analyst",
+      "years_experience": 3,
+      "key_skills": [
+        "Customer Service",
+        "Project Management",
+        "Sales"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Bilingual proficiency",
+            "Customer Service experience"
+          ],
+          "gaps": [
+            "Lack of Oracle EBS experience",
+            "No integration development experience",
+            "No technical expertise in Oracle Integration Cloud, SOA, or WebLogic"
+          ],
+          "summary": "Beatriz lacks the technical expertise and Oracle EBS experience required for the Integration Developer role, but has strong customer service skills."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Customer Service experience",
+            "Project Management skills",
+            "Bilingual proficiency"
+          ],
+          "gaps": [
+            "Limited Oracle EBS expertise",
+            "No experience with EBS upgrade cycles",
+            "No experience with JIRA, Confluence, or Salesforce"
+          ],
+          "summary": "Beatriz has some relevant skills for the Business Systems Analyst role, but lacks specific Oracle EBS expertise and experience with required tools and systems."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 2,
+      "contact_note": "Reach out to Beatriz to discuss potential training or development opportunities to fill the gaps in her skills and experience for either role.",
+      "candidate_id": "candidate-19"
+    },
+    {
+      "candidate_name": "Gonzalo Risso Trelles",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Head of Administration & Finance",
+      "years_experience": 8,
+      "key_skills": [
+        "Accounting",
+        "Oracle E-Business Suite",
+        "Financial Reporting",
+        "Team Leadership"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Oracle E-Business Suite knowledge"
+          ],
+          "gaps": [
+            "Lack of integration development experience",
+            "No exposure to Oracle Integration Cloud",
+            "Limited technical expertise"
+          ],
+          "summary": "Gonzalo has some knowledge of Oracle EBS, but lacks the technical expertise and integration development experience required for the role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Oracle E-Business Suite knowledge",
+            "Financial expertise"
+          ],
+          "gaps": [
+            "Limited experience as a Business Systems Analyst",
+            "No experience with EBS upgrade cycles",
+            "No experience with Agile/Sprint execution"
+          ],
+          "summary": "Gonzalo has some relevant skills, but lacks the specific experience and expertise required for the Business Systems Analyst role."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 1,
+      "contact_note": "Gonzalo may not be a strong fit for either role, but his Oracle EBS knowledge and financial expertise could be valuable in other contexts, so it's worth exploring potential opportunities.",
+      "candidate_id": "candidate-20"
+    },
+    {
+      "candidate_name": "Ximena Carballo Tabárez",
+      "location": "Uruguay",
+      "current_title": "Healthcare Commercial Representative",
+      "years_experience": 15,
+      "key_skills": [
+        "Oracle E-Business Suite",
+        "Logistics Management",
+        "SharePoint",
+        "Conflict Resolution",
+        "Product Marketing",
+        "Customer Relationship Management (CRM)",
+        "Process Improvement"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Strong problem-solving skills",
+            "Experience with customer relationship management"
+          ],
+          "gaps": [
+            "Lack of experience with Oracle Integration Cloud",
+            "No experience with SOA/WebLogic or Java",
+            "Limited understanding of Oracle R12 data model and base tables"
+          ],
+          "summary": "Ximena has strong problem-solving skills and experience with customer relationship management, but lacks the technical expertise required for the Integration Developer role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Experience with Oracle E-Business Suite",
+            "Strong communication and stakeholder management skills"
+          ],
+          "gaps": [
+            "Limited experience with EBS upgrade cycles",
+            "No experience with JIRA or Confluence",
+            "Limited understanding of Order-to-Cash and Procure-to-Pay processes"
+          ],
+          "summary": "Ximena has experience with Oracle E-Business Suite and strong communication skills, but lacks the functional expertise and technical skills required for the Business Systems Analyst role."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 1,
+      "contact_note": "Ximena may not be a strong fit for either role, but her transferable skills and experience with Oracle E-Business Suite make her worth considering for future opportunities.",
+      "candidate_id": "candidate-21"
+    },
+    {
+      "candidate_name": "Adriana Vidal Cuevas",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Treasury Analyst",
+      "years_experience": 5,
+      "key_skills": [
+        "Oracle E-Business Suite",
+        "SAP Business One",
+        "Accounting",
+        "Finance"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Basic knowledge of Oracle E-Business Suite"
+          ],
+          "gaps": [
+            "Lack of experience in integration development",
+            "No exposure to Oracle Integration Cloud",
+            "Limited technical expertise"
+          ],
+          "summary": "Adriana has basic knowledge of Oracle E-Business Suite, but lacks experience in integration development and technical expertise required for the role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Basic knowledge of Oracle E-Business Suite",
+            "Experience in accounting and finance"
+          ],
+          "gaps": [
+            "Lack of experience as a Business Systems Analyst",
+            "Limited knowledge of EBS functional areas",
+            "No experience with EBS upgrade cycles"
+          ],
+          "summary": "Adriana has basic knowledge of Oracle E-Business Suite and experience in accounting and finance, but lacks experience as a Business Systems Analyst and knowledge of EBS functional areas."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 1,
+      "contact_note": "Adriana may not be a strong fit for either role, but her basic knowledge of Oracle E-Business Suite and experience in accounting and finance could be worth exploring further.",
+      "candidate_id": "candidate-23"
+    },
+    {
+      "candidate_name": "Esteban Vargas Galarza",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Accounting Specialist",
+      "years_experience": 10,
+      "key_skills": [
+        "Acumatica ERP",
+        "Microsoft Excel",
+        "Oracle E-Business Suite"
+      ],
+      "languages": [
+        "Spanish",
+        "English",
+        "Portuguese"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Basic understanding of Oracle E-Business Suite"
+          ],
+          "gaps": [
+            "Lack of experience in integration development",
+            "No experience with Oracle Integration Cloud",
+            "Limited technical expertise"
+          ],
+          "summary": "Esteban has a basic understanding of Oracle E-Business Suite, but lacks experience in integration development and technical expertise required for the role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Experience with Oracle E-Business Suite",
+            "Accounting background"
+          ],
+          "gaps": [
+            "Limited experience with EBS upgrade cycles",
+            "No experience with JIRA, Confluence, or other required tools"
+          ],
+          "summary": "Esteban has experience with Oracle E-Business Suite and an accounting background, but lacks experience with EBS upgrade cycles and other required tools."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 1,
+      "contact_note": "Esteban may not be a strong fit for either role, but could be considered for an entry-level position or training program to develop necessary skills.",
+      "candidate_id": "candidate-24"
+    },
+    {
+      "candidate_name": "Romina Pintado Echeverría",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Customer Service Representative",
+      "years_experience": 6,
+      "key_skills": [
+        "Customer Service",
+        "Microsoft Excel",
+        "Microsoft Office",
+        "Oracle E-Business Suite",
+        "ServiceNow"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Bilingual proficiency",
+            "Basic understanding of Oracle E-Business Suite"
+          ],
+          "gaps": [
+            "Lack of integration development experience",
+            "No experience with Oracle Integration Cloud",
+            "Limited technical expertise"
+          ],
+          "summary": "Romina lacks the required technical expertise and experience in integration development, making her a poor fit for this role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Bilingual proficiency",
+            "Customer service experience",
+            "Basic understanding of Oracle E-Business Suite"
+          ],
+          "gaps": [
+            "Limited experience as a Business Systems Analyst",
+            "No experience with EBS upgrade cycles",
+            "Limited functional expertise in Order-to-Cash, Procure-to-Pay, and Financials"
+          ],
+          "summary": "While Romina has some relevant skills, her lack of experience as a Business Systems Analyst and limited functional expertise make her a poor fit for this role."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 1,
+      "contact_note": "Romina may not be a strong fit for either role, but her bilingual proficiency and basic understanding of Oracle E-Business Suite could make her a potential candidate for future opportunities with additional training and experience.",
+      "candidate_id": "candidate-25"
+    },
+    {
+      "candidate_name": "Mariana Acuña Espinosa",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Office Administrative Assistant",
+      "years_experience": 8,
+      "key_skills": [
+        "Administration",
+        "Microsoft Excel",
+        "Oracle E-Business Suite",
+        "Customer Service"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Basic knowledge of Oracle E-Business Suite"
+          ],
+          "gaps": [
+            "Lack of integration development experience",
+            "No exposure to Oracle Integration Cloud",
+            "Limited technical expertise"
+          ],
+          "summary": "Mariana lacks the required technical expertise and experience in integration development, making her a poor fit for this role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Basic knowledge of Oracle E-Business Suite",
+            "Administrative experience"
+          ],
+          "gaps": [
+            "Limited Oracle EBS R12 expertise",
+            "No experience with EBS upgrade cycles",
+            "Lack of business systems analysis skills"
+          ],
+          "summary": "While Mariana has some administrative experience and basic knowledge of Oracle E-Business Suite, she lacks the required expertise and experience in business systems analysis and Oracle EBS R12."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 1,
+      "contact_note": "Mariana may not be a strong fit for either role, but her basic knowledge of Oracle E-Business Suite could be a starting point for further discussion and potential training or development opportunities.",
+      "candidate_id": "candidate-27"
+    },
+    {
+      "candidate_name": "Daniela Larrañaga Pose",
+      "location": "Montevideo, Uruguay",
+      "current_title": "Account Analyst",
+      "years_experience": 4,
+      "key_skills": [
+        "Oracle E-Business Suite",
+        "SAP",
+        "Power Query"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Basic knowledge of Oracle E-Business Suite"
+          ],
+          "gaps": [
+            "Lack of experience in integration development",
+            "No exposure to Oracle Integration Cloud",
+            "Limited technical expertise"
+          ],
+          "summary": "Daniela lacks the required technical expertise and experience in integration development, making her a poor fit for this role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Basic knowledge of Oracle E-Business Suite",
+            "Experience with accounting systems"
+          ],
+          "gaps": [
+            "Limited experience in Business Systems Analysis",
+            "No experience with EBS upgrade cycles",
+            "Limited functional expertise in Order-to-Cash and Procure-to-Pay"
+          ],
+          "summary": "While Daniela has some basic knowledge of Oracle E-Business Suite, she lacks the required experience and expertise in Business Systems Analysis, making her a poor fit for this role."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 1,
+      "contact_note": "Daniela may not be a strong fit for either role, but her basic knowledge of Oracle E-Business Suite and experience with accounting systems could make her a potential candidate for entry-level positions or training programs.",
+      "candidate_id": "candidate-29"
+    },
+    {
+      "candidate_name": "Aarav Krishnan Sharma",
+      "location": "Punta del Este, Uruguay",
+      "current_title": "Técnico superior en Diseño de productos / Visual Merchandiser",
+      "years_experience": 11,
+      "key_skills": [
+        "Business Analysis",
+        "Team Leadership",
+        "Event Organization",
+        "3D Printing"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "scores": {
+        "job_a": {
+          "score": 20,
+          "fit": false,
+          "strengths": [
+            "Strong problem-solving skills",
+            "Ability to manage multiple priorities"
+          ],
+          "gaps": [
+            "Lack of experience with Oracle EBS",
+            "No exposure to Oracle Integration Cloud",
+            "No knowledge of Java, JSON, Python, or Unix Shell scripting"
+          ],
+          "summary": "Aarav lacks the necessary technical expertise and experience with Oracle EBS and integration development, making him a poor fit for this role."
+        },
+        "job_b": {
+          "score": 40,
+          "fit": false,
+          "strengths": [
+            "Business analysis experience",
+            "Team leadership skills",
+            "Bilingual proficiency"
+          ],
+          "gaps": [
+            "Limited experience with Oracle EBS R12",
+            "No experience with EBS upgrade cycles",
+            "No knowledge of Order-to-Cash, Procure-to-Pay, or Financials modules"
+          ],
+          "summary": "Aarav has some relevant experience in business analysis, but lacks the specific Oracle EBS expertise and experience required for this role."
+        }
+      },
+      "overall_fit": "neither",
+      "priority_rank_hint": 1,
+      "contact_note": "Aarav may not be a strong fit for either role, but his business analysis experience and bilingual proficiency make him worth considering for other opportunities.",
+      "candidate_id": "candidate-30"
+    }
+  ],
+  "buckets": {
+    "both": [
+      {
+        "candidate_name": "Alejandro Pereira Vázquez",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Consulting Solution Director at Oracle-NetSuite",
+        "years_experience": 24,
+        "key_skills": [
+          "Oracle E-Business Suite",
+          "ERP",
+          "Enterprise Resource Planning"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Strong background in Oracle ERP systems",
+              "Experience with Oracle E-Business Suite",
+              "Understanding of LATAM market federal regulations"
+            ],
+            "gaps": [
+              "Limited experience with Oracle Integration Cloud",
+              "No direct experience with SOA / WebLogic"
+            ],
+            "summary": "Alejandro has a strong background in Oracle ERP systems and experience with Oracle E-Business Suite, making him a good fit for the Integration Developer role. However, he may require additional training on Oracle Integration Cloud and SOA / WebLogic."
+          },
+          "job_b": {
+            "score": 90,
+            "fit": true,
+            "strengths": [
+              "Strong Oracle EBS R12 expertise",
+              "Experience with EBS upgrade cycles",
+              "Understanding of LATAM market federal regulations"
+            ],
+            "gaps": [
+              "No direct experience with JIRA or Confluence"
+            ],
+            "summary": "Alejandro has strong Oracle EBS R12 expertise and experience with EBS upgrade cycles, making him a strong fit for the Business Systems Analyst role. He also has a good understanding of LATAM market federal regulations, which is a plus."
+          }
+        },
+        "overall_fit": "both",
+        "priority_rank_hint": 5,
+        "contact_note": "Alejandro's strong background in Oracle ERP systems and experience with Oracle E-Business Suite make him a high-priority candidate to contact for both roles.",
+        "candidate_id": "candidate-01"
+      },
+      {
+        "candidate_name": "Pablo Ibáñez Cantera",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Professional Freelancer",
+        "years_experience": 20,
+        "key_skills": [
+          "Oracle eBS",
+          "PL/SQL",
+          "Java",
+          "Oracle Forms"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Strong Oracle eBS expertise",
+              "Experience with PL/SQL and Java",
+              "Hands-on experience with Oracle Forms and customizations"
+            ],
+            "gaps": [
+              "Limited experience with Oracle Integration Cloud and SOA/WebLogic",
+              "No direct experience with ETL using Matillion or data integration with Snowflake"
+            ],
+            "summary": "Pablo has strong Oracle eBS expertise and experience with PL/SQL and Java, making him a good fit for the Integration Developer role. However, he lacks direct experience with Oracle Integration Cloud and SOA/WebLogic, which may require additional training."
+          },
+          "job_b": {
+            "score": 90,
+            "fit": true,
+            "strengths": [
+              "Strong Oracle eBS expertise",
+              "Experience with Financials modules and customizations",
+              "Excellent problem-solving and communication skills"
+            ],
+            "gaps": [
+              "Limited experience with JIRA and Confluence",
+              "No direct experience with Salesforce, SAP Hybris, or Inspyrus"
+            ],
+            "summary": "Pablo has extensive experience with Oracle eBS, particularly in Financials modules, and has excellent problem-solving and communication skills, making him a strong fit for the Business Systems Analyst role. He may need to learn JIRA and Confluence, but his overall skills and experience make him a top candidate."
+          }
+        },
+        "overall_fit": "both",
+        "priority_rank_hint": 5,
+        "contact_note": "Pablo's strong Oracle eBS expertise and excellent problem-solving skills make him a top candidate for both roles, and he should be contacted immediately to discuss opportunities.",
+        "candidate_id": "candidate-28"
+      },
+      {
+        "candidate_name": "Sebastián Roselló Pintos",
+        "location": "Uruguay",
+        "current_title": "Analyst Programmer",
+        "years_experience": 25,
+        "key_skills": [
+          "Oracle",
+          "Peoplesoft",
+          "ERP"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Strong Oracle EBS experience",
+              "Experience with integration projects"
+            ],
+            "gaps": [
+              "Limited experience with Oracle Integration Cloud",
+              "No experience with SOA/WebLogic"
+            ],
+            "summary": "Sebastián has strong Oracle EBS experience and a background in integration projects, making him a good fit for the Integration Developer role. However, he may need training on Oracle Integration Cloud and SOA/WebLogic."
+          },
+          "job_b": {
+            "score": 90,
+            "fit": true,
+            "strengths": [
+              "Strong Oracle EBS expertise",
+              "Experience with business systems analysis"
+            ],
+            "gaps": [
+              "No experience with JIRA or Confluence",
+              "Limited experience with Salesforce or SAP Hybris"
+            ],
+            "summary": "Sebastián has strong Oracle EBS expertise and a background in business systems analysis, making him a strong fit for the Business Systems Analyst role. He may need training on JIRA, Confluence, and other tools, but his overall experience and skills make him a good candidate."
+          }
+        },
+        "overall_fit": "both",
+        "priority_rank_hint": 4,
+        "contact_note": "Sebastián's strong Oracle EBS experience and business systems analysis background make him a good candidate for both roles, and he should be contacted to discuss his qualifications and interests further.",
+        "candidate_id": "candidate-22"
+      },
+      {
+        "candidate_name": "Lucía Fernández Méndez",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Director en Innova Nexo",
+        "years_experience": 14,
+        "key_skills": [
+          "Oracle Database",
+          "Oracle E-Business Suite",
+          "Scrum",
+          "Unix"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 70,
+            "fit": true,
+            "strengths": [
+              "Oracle Database expertise",
+              "experience with Oracle E-Business Suite",
+              "strong technical background"
+            ],
+            "gaps": [
+              "limited experience with Oracle Integration Cloud",
+              "no direct experience with SOA/WebLogic"
+            ],
+            "summary": "Lucía has a strong technical background and experience with Oracle E-Business Suite, but may require additional training on Oracle Integration Cloud and SOA/WebLogic."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "strong Oracle E-Business Suite expertise",
+              "experience with business systems analysis",
+              "bilingual proficiency"
+            ],
+            "gaps": [
+              "no direct experience with EBS upgrade cycles",
+              "limited experience with JIRA and Confluence"
+            ],
+            "summary": "Lucía has a strong background in Oracle E-Business Suite and business systems analysis, making her a good fit for this role, but may require additional training on EBS upgrade cycles and Agile tools."
+          }
+        },
+        "overall_fit": "both",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Lucía to discuss her interest in both roles and assess her availability for immediate start.",
+        "candidate_id": "candidate-02"
+      },
+      {
+        "candidate_name": "Rohan Iyer Subramaniam",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Oracle Techno Functional Consultant",
+        "years_experience": 5,
+        "key_skills": [
+          "Oracle EBS",
+          "Oracle SCM",
+          "PL/SQL",
+          "SQL"
+        ],
+        "languages": [
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 70,
+            "fit": true,
+            "strengths": [
+              "Oracle EBS experience",
+              "PL/SQL skills",
+              "experience with Oracle modules"
+            ],
+            "gaps": [
+              "limited experience with Oracle Integration Cloud",
+              "no mention of Java, JSON, or Python skills"
+            ],
+            "summary": "Rohan has a strong background in Oracle EBS and PL/SQL, but may require additional training on Oracle Integration Cloud and other technical skills required for the role."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Oracle EBS expertise",
+              "experience with Oracle modules",
+              "strong problem-solving skills"
+            ],
+            "gaps": [
+              "limited experience with EBS upgrade cycles",
+              "no mention of JIRA or Confluence experience"
+            ],
+            "summary": "Rohan has a strong foundation in Oracle EBS and functional expertise, making him a good fit for the Business Systems Analyst role, but may need to develop skills in EBS upgrade cycles and Agile project management tools."
+          }
+        },
+        "overall_fit": "both",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Rohan to discuss his interest in both roles and assess his willingness to develop additional skills required for each position.",
+        "candidate_id": "candidate-17"
+      }
+    ],
+    "job_a_only": [
+      {
+        "candidate_name": "Joaquín Salgado Núñez",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Integration Engineer",
+        "years_experience": 18,
+        "key_skills": [
+          "Oracle",
+          "PL/SQL",
+          "JavaScript",
+          "SQL",
+          "XML"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Strong Oracle expertise",
+              "Experience with integration development",
+              "PL/SQL skills"
+            ],
+            "gaps": [
+              "Limited experience with Oracle Integration Cloud",
+              "No direct experience with SOA/WebLogic"
+            ],
+            "summary": "Joaquín has strong Oracle expertise and experience with integration development, making him a good fit for the Integration Developer role. However, he may need some training on Oracle Integration Cloud and SOA/WebLogic."
+          },
+          "job_b": {
+            "score": 60,
+            "fit": false,
+            "strengths": [
+              "Strong Oracle expertise",
+              "Experience with database administration"
+            ],
+            "gaps": [
+              "Limited experience with business analysis",
+              "No direct experience with EBS upgrade cycles"
+            ],
+            "summary": "Joaquín has strong Oracle expertise, but his experience is more focused on technical roles, making him a less strong fit for the Business Systems Analyst role. He may need to develop his business analysis skills and experience with EBS upgrade cycles."
+          }
+        },
+        "overall_fit": "job_a_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Joaquín to discuss the Integration Developer role and assess his interest in the position, as well as his availability to start.",
+        "candidate_id": "candidate-07"
+      },
+      {
+        "candidate_name": "Camila Etcheverry Soto",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Integration Engineer | Software Developer",
+        "years_experience": 5,
+        "key_skills": [
+          "Integration Engineering",
+          "Mulesoft",
+          "Dell Boomi",
+          "JavaScript",
+          "SQL",
+          "AWS CloudFormation"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 70,
+            "fit": true,
+            "strengths": [
+              "Integration development experience",
+              "Strong technical skills",
+              "Bilingual proficiency"
+            ],
+            "gaps": [
+              "Limited Oracle EBS experience",
+              "No direct experience with Oracle Integration Cloud"
+            ],
+            "summary": "Camila has a strong background in integration development and technical skills, but limited experience with Oracle EBS and Oracle Integration Cloud. With some training, she could be a good fit for this role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Technical skills",
+              "Bilingual proficiency"
+            ],
+            "gaps": [
+              "Limited business analysis experience",
+              "No direct experience with Oracle EBS R12",
+              "No experience with EBS upgrade cycles"
+            ],
+            "summary": "Camila lacks the business analysis experience and Oracle EBS R12 expertise required for this role. She may not be the best fit for this position."
+          }
+        },
+        "overall_fit": "job_a_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Camila to discuss her interest in the Integration Developer role and assess her willingness to learn Oracle EBS and Oracle Integration Cloud.",
+        "candidate_id": "candidate-08"
+      },
+      {
+        "candidate_name": "Valentina Acosta Romero",
+        "location": "Uruguay",
+        "current_title": "Integration Developer",
+        "years_experience": 7,
+        "key_skills": [
+          "Java",
+          "SQL",
+          "Oracle Database",
+          "WebSphere MQ",
+          "IBM Integration Bus",
+          "Git",
+          "JIRA"
+        ],
+        "languages": [
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 70,
+            "fit": true,
+            "strengths": [
+              "Java",
+              "SQL",
+              "Oracle Database",
+              "integration development experience"
+            ],
+            "gaps": [
+              "Oracle Integration Cloud",
+              "SOA / WebLogic",
+              "Advanced PL/SQL",
+              "LATAM market federal regulations"
+            ],
+            "summary": "Valentina has relevant experience in integration development and strong technical skills, but lacks specific experience with Oracle Integration Cloud and SOA / WebLogic."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "customer support experience",
+              "problem-solving skills"
+            ],
+            "gaps": [
+              "Oracle EBS R12 expertise",
+              "EBS upgrade cycles",
+              "business systems analysis experience"
+            ],
+            "summary": "Valentina lacks strong Oracle EBS R12 expertise and business systems analysis experience, making her a less suitable fit for this role."
+          }
+        },
+        "overall_fit": "job_a_only",
+        "priority_rank_hint": 3,
+        "contact_note": "Reach out to Valentina to discuss her interest in the Integration Developer role and assess her potential to learn and adapt to the required technologies.",
+        "candidate_id": "candidate-06"
+      }
+    ],
+    "job_b_only": [
+      {
+        "candidate_name": "Tomás Iglesias Rivero",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Accounts Payable Analyst",
+        "years_experience": 9,
+        "key_skills": [
+          "Oracle EBS",
+          "Accounts Payable",
+          "Power BI",
+          "Python",
+          "SQL"
+        ],
+        "languages": [
+          "Spanish",
+          "English",
+          "Portuguese"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Oracle EBS experience",
+              "LATAM market knowledge"
+            ],
+            "gaps": [
+              "lack of integration development experience",
+              "no exposure to Oracle Integration Cloud",
+              "limited technical expertise"
+            ],
+            "summary": "Tomás has strong Oracle EBS experience, but lacks the technical skills and integration development experience required for this role."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Oracle EBS expertise",
+              "accounts payable experience",
+              "bilingual proficiency",
+              "LATAM market knowledge"
+            ],
+            "gaps": [
+              "limited experience with EBS upgrade cycles",
+              "no experience with JIRA or Confluence"
+            ],
+            "summary": "Tomás has strong Oracle EBS expertise and accounts payable experience, making him a good fit for this role, but may require some training on specific tools and systems."
+          }
+        },
+        "overall_fit": "job_b_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Tomás to discuss the Business Systems Analyst role and assess his interest in the position, highlighting the opportunities for growth and development within the company.",
+        "candidate_id": "candidate-09"
+      },
+      {
+        "candidate_name": "Renata Cabral Brizuela",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Oracle Senior Consultant",
+        "years_experience": 15,
+        "key_skills": [
+          "Oracle EBS",
+          "Project Management",
+          "SQL",
+          "Oracle Database"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Oracle EBS experience",
+              "Project Management skills"
+            ],
+            "gaps": [
+              "Lack of integration development experience",
+              "No exposure to Oracle Integration Cloud",
+              "Limited technical expertise in Java, JSON, Python, and Unix Shell scripting"
+            ],
+            "summary": "Renata has strong Oracle EBS experience, but lacks the required integration development skills and technical expertise for this role."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Strong Oracle EBS expertise",
+              "Project Management experience",
+              "Bilingual proficiency"
+            ],
+            "gaps": [
+              "Limited experience with EBS upgrade cycles",
+              "No direct experience with JIRA, Confluence, or Salesforce"
+            ],
+            "summary": "Renata has a strong background in Oracle EBS and project management, making her a good fit for this Business Systems Analyst role."
+          }
+        },
+        "overall_fit": "job_b_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Renata to discuss the Business Systems Analyst opportunity, highlighting her relevant Oracle EBS experience and project management skills.",
+        "candidate_id": "candidate-10"
+      },
+      {
+        "candidate_name": "Bruno Olivera Suárez",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Senior Software Implementation Consultant",
+        "years_experience": 17,
+        "key_skills": [
+          "Oracle EBS",
+          "Sistemas de planificación de recursos empresariales",
+          "Presales"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "experience with Oracle EBS",
+              "strong understanding of business processes"
+            ],
+            "gaps": [
+              "lack of experience with Oracle Integration Cloud",
+              "limited technical expertise in areas like Java, JSON, and Unix Shell scripting"
+            ],
+            "summary": "Bruno has experience with Oracle EBS, but lacks the technical expertise required for the Integration Developer role, particularly in areas like Oracle Integration Cloud and advanced PL/SQL."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "strong Oracle EBS expertise",
+              "experience with business process optimization",
+              "bilingual proficiency"
+            ],
+            "gaps": [
+              "limited experience with EBS upgrade cycles",
+              "no direct experience with JIRA or Confluence"
+            ],
+            "summary": "Bruno has a strong background in Oracle EBS and business process optimization, making him a good fit for the Business Systems Analyst role, although he may need some training on specific tools like JIRA and Confluence."
+          }
+        },
+        "overall_fit": "job_b_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Bruno to discuss the Business Systems Analyst role and explore how his Oracle EBS expertise can be leveraged to support business operations and innovation.",
+        "candidate_id": "candidate-11"
+      },
+      {
+        "candidate_name": "Pilar Mendoza Castellanos",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Administration | Planning & Analyst",
+        "years_experience": 10,
+        "key_skills": [
+          "Oracle Financials",
+          "Essbase",
+          "Microsoft Excel",
+          "Microsoft Power BI"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Oracle Financials experience",
+              "bilingual proficiency"
+            ],
+            "gaps": [
+              "lack of integration development experience",
+              "no exposure to Oracle Integration Cloud",
+              "limited technical expertise"
+            ],
+            "summary": "Pilar has some relevant experience with Oracle Financials, but lacks the technical expertise and integration development experience required for the role."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Oracle Financials experience",
+              "bilingual proficiency",
+              "strong analytical skills"
+            ],
+            "gaps": [
+              "limited experience with EBS upgrade cycles",
+              "no experience with JIRA or Confluence"
+            ],
+            "summary": "Pilar has a strong background in Oracle Financials and analytical skills, making her a good fit for the Business Systems Analyst role, although she may need some training on specific tools and systems."
+          }
+        },
+        "overall_fit": "job_b_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Pilar to discuss the Business Systems Analyst role and how her skills and experience align with the position.",
+        "candidate_id": "candidate-12"
+      },
+      {
+        "candidate_name": "Florencia Cardozo Lema",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Director, Strategic Marketing",
+        "years_experience": 15,
+        "key_skills": [
+          "Oracle EBS",
+          "Project Management",
+          "Product Management"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Oracle EBS experience",
+              "project management skills"
+            ],
+            "gaps": [
+              "lack of integration development experience",
+              "no experience with Oracle Integration Cloud"
+            ],
+            "summary": "Florencia has experience with Oracle EBS, but lacks the technical expertise required for an integration development role, such as experience with Oracle Integration Cloud and SOA/WebLogic."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Oracle EBS experience",
+              "project management skills",
+              "business analysis skills"
+            ],
+            "gaps": [
+              "no experience with EBS upgrade cycles",
+              "limited knowledge of LATAM market federal regulations"
+            ],
+            "summary": "Florencia has a strong background in Oracle EBS and project management, making her a good fit for a Business Systems Analyst role, although she may need some training on EBS upgrade cycles and LATAM market regulations."
+          }
+        },
+        "overall_fit": "job_b_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Florencia to discuss the Business Systems Analyst role and how her skills and experience align with the position.",
+        "candidate_id": "candidate-14"
+      },
+      {
+        "candidate_name": "Federico Larrosa Ventura",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Functional Leader",
+        "years_experience": 8,
+        "key_skills": [
+          "SQL",
+          "Business Analysis",
+          "Team Leadership"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "SQL",
+              "Team Leadership"
+            ],
+            "gaps": [
+              "Oracle Integration Cloud",
+              "SOA / WebLogic",
+              "Advanced PL/SQL",
+              "Java, JSON, Python",
+              "Unix Shell scripting",
+              "JDeveloper",
+              "GitHub"
+            ],
+            "summary": "Federico has some relevant skills like SQL and team leadership, but lacks experience in Oracle EBS integrations, Oracle Integration Cloud, and other required technical skills."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Business Analysis",
+              "Team Leadership",
+              "SQL",
+              "Oracle EBS functional knowledge"
+            ],
+            "gaps": [
+              "EBS upgrade cycles",
+              "JIRA",
+              "Confluence",
+              "Salesforce, SAP Hybris, Concur, Inspyrus"
+            ],
+            "summary": "Federico has strong business analysis and team leadership skills, and some experience with Oracle EBS, making him a good fit for the Business Systems Analyst role."
+          }
+        },
+        "overall_fit": "job_b_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Federico to discuss the Business Systems Analyst role and explore how his skills and experience align with the position.",
+        "candidate_id": "candidate-15"
+      },
+      {
+        "candidate_name": "Andrés Saravia Núñez",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Consultor Especialista en Contabilidad, Finanzas, Proyectos de inversión, Fusiones y Adquisiciones, Automatización de procesos",
+        "years_experience": 16,
+        "key_skills": [
+          "Oracle E-Business Suite",
+          "ERP SAP",
+          "Accounting",
+          "Process Automation",
+          "Team Leadership"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Oracle E-Business Suite experience",
+              "process automation skills"
+            ],
+            "gaps": [
+              "lack of integration development experience",
+              "limited technical expertise in Oracle Integration Cloud, SOA, and Java"
+            ],
+            "summary": "Andrés has experience with Oracle E-Business Suite, but lacks the technical skills required for the Integration Developer role, such as Oracle Integration Cloud and Java expertise."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Oracle E-Business Suite expertise",
+              "financial management experience",
+              "team leadership skills"
+            ],
+            "gaps": [
+              "limited experience with EBS upgrade cycles",
+              "no direct experience with JIRA or Confluence"
+            ],
+            "summary": "Andrés has strong Oracle E-Business Suite expertise and financial management experience, making him a good fit for the Business Systems Analyst role, although he may need some training on EBS upgrade cycles and Agile tools."
+          }
+        },
+        "overall_fit": "job_b_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Andrés to discuss the Business Systems Analyst role and explore how his Oracle E-Business Suite expertise can be leveraged to support the company's operations.",
+        "candidate_id": "candidate-18"
+      },
+      {
+        "candidate_name": "Hernán Lacuesta Bordoni",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Foreign Trade Department",
+        "years_experience": 15,
+        "key_skills": [
+          "Oracle E-Business Suite",
+          "Supplier Management",
+          "Data Analysis",
+          "Process Improvement"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Oracle E-Business Suite experience",
+              "supply chain knowledge"
+            ],
+            "gaps": [
+              "lack of integration development experience",
+              "no exposure to Oracle Integration Cloud",
+              "limited technical expertise"
+            ],
+            "summary": "Hernán has some relevant experience with Oracle EBS, but lacks the technical skills and integration development experience required for this role."
+          },
+          "job_b": {
+            "score": 80,
+            "fit": true,
+            "strengths": [
+              "Oracle E-Business Suite expertise",
+              "supply chain knowledge",
+              "strong analytical skills"
+            ],
+            "gaps": [
+              "limited experience with EBS upgrade cycles",
+              "no experience with JIRA or Confluence"
+            ],
+            "summary": "Hernán has strong Oracle EBS experience and analytical skills, making him a good fit for this Business Systems Analyst role, although some additional training may be required."
+          }
+        },
+        "overall_fit": "job_b_only",
+        "priority_rank_hint": 4,
+        "contact_note": "Reach out to Hernán to discuss the Business Systems Analyst role and assess his interest in the position, highlighting the opportunities for growth and development within the company.",
+        "candidate_id": "candidate-26"
+      },
+      {
+        "candidate_name": "Diego Martínez Castro",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Project Director",
+        "years_experience": 15,
+        "key_skills": [
+          "Java",
+          "PL/SQL",
+          "SQL",
+          "Oracle E-Business Suite"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "PL/SQL",
+              "Oracle E-Business Suite"
+            ],
+            "gaps": [
+              "Oracle Integration Cloud",
+              "SOA / WebLogic",
+              "Unix Shell scripting",
+              "JDeveloper",
+              "GitHub"
+            ],
+            "summary": "Diego has some relevant technical skills, but lacks experience in Oracle Integration Cloud, SOA / WebLogic, and other required technologies, making him a poor fit for this role."
+          },
+          "job_b": {
+            "score": 70,
+            "fit": true,
+            "strengths": [
+              "Oracle E-Business Suite",
+              "PL/SQL",
+              "SQL",
+              "customer service",
+              "communication"
+            ],
+            "gaps": [
+              "EBS upgrade cycles",
+              "JIRA",
+              "Confluence",
+              "Salesforce"
+            ],
+            "summary": "Diego has a strong background in Oracle E-Business Suite and relevant technical skills, making him a good fit for this role, although he may need some training on specific tools and systems."
+          }
+        },
+        "overall_fit": "job_b_only",
+        "priority_rank_hint": 3,
+        "contact_note": "Reach out to Diego to discuss his interest in the Business Systems Analyst role and assess his willingness to learn new tools and systems.",
+        "candidate_id": "candidate-03"
+      }
+    ],
+    "neither": [
+      {
+        "candidate_name": "Sofía Rodríguez Bermúdez",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Founder at KinergyLabs",
+        "years_experience": 18,
+        "key_skills": [
+          "Java",
+          "J2EE",
+          "Oracle EBS",
+          "Integration Development",
+          "Software Architecture"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Strong technical background",
+              "Experience with Java and software development"
+            ],
+            "gaps": [
+              "Lack of direct experience with Oracle EBS integrations",
+              "No experience with Oracle Integration Cloud (OIC)"
+            ],
+            "summary": "Sofía has a strong technical background, but lacks direct experience with Oracle EBS integrations and Oracle Integration Cloud (OIC), making her a less strong fit for this role."
+          },
+          "job_b": {
+            "score": 60,
+            "fit": false,
+            "strengths": [
+              "Strong technical background",
+              "Experience with software development and architecture"
+            ],
+            "gaps": [
+              "Lack of direct experience with Oracle EBS",
+              "No experience with EBS upgrade cycles"
+            ],
+            "summary": "Sofía has a strong technical background, but lacks direct experience with Oracle EBS and EBS upgrade cycles, making her a moderate fit for this role."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 3,
+        "contact_note": "Approach Sofía to discuss potential opportunities, but prioritize other candidates with more direct experience with Oracle EBS.",
+        "candidate_id": "candidate-04"
+      },
+      {
+        "candidate_name": "Mateo Silva Cabrera",
+        "location": "Salto, Uruguay",
+        "current_title": "Integration Engineer",
+        "years_experience": 8,
+        "key_skills": [
+          "Java",
+          "APIs",
+          "SQL",
+          "API Gateways"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 60,
+            "fit": false,
+            "strengths": [
+              "Java",
+              "APIs",
+              "SQL"
+            ],
+            "gaps": [
+              "Oracle EBS R12 expertise",
+              "Oracle Integration Cloud",
+              "SOA/WebLogic"
+            ],
+            "summary": "Mateo has some relevant technical skills, but lacks specific experience with Oracle EBS R12 and Oracle Integration Cloud, making him a less strong fit for this role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "problem-solving",
+              "communication"
+            ],
+            "gaps": [
+              "Oracle EBS R12 expertise",
+              "Business Systems Analyst experience",
+              "EBS upgrade cycles"
+            ],
+            "summary": "Mateo's background is more technical and lacks the specific Business Systems Analyst experience and Oracle EBS R12 expertise required for this role."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 2,
+        "contact_note": "Mateo may be a good candidate for future technical roles, but currently lacks the specific experience required for these positions.",
+        "candidate_id": "candidate-05"
+      },
+      {
+        "candidate_name": "Ignacio Barreto Aldana",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Oracle Techno-Functional Consultant",
+        "years_experience": 3,
+        "key_skills": [
+          "Oracle E-Business Suite",
+          "Oracle Database",
+          "PL/SQL",
+          "Oracle SQL Developer"
+        ],
+        "languages": [
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Oracle E-Business Suite experience",
+              "PL/SQL skills"
+            ],
+            "gaps": [
+              "lack of integration development experience",
+              "no exposure to Oracle Integration Cloud",
+              "limited knowledge of LATAM market federal regulations"
+            ],
+            "summary": "Ignacio has some relevant technical skills, but lacks experience in integration development and Oracle Integration Cloud, making him a less strong fit for this role."
+          },
+          "job_b": {
+            "score": 60,
+            "fit": false,
+            "strengths": [
+              "Oracle E-Business Suite experience",
+              "technical consulting background"
+            ],
+            "gaps": [
+              "limited business systems analysis experience",
+              "no experience with EBS upgrade cycles",
+              "no knowledge of Brazil tax regulations"
+            ],
+            "summary": "Ignacio has a good foundation in Oracle E-Business Suite, but needs more experience in business systems analysis and EBS upgrade cycles to be a strong fit for this role."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 2,
+        "contact_note": "Reach out to Ignacio to discuss potential training or development opportunities to enhance his skills and fit for either role.",
+        "candidate_id": "candidate-13"
+      },
+      {
+        "candidate_name": "Manuela Posadas Quintero",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Accounting Manager",
+        "years_experience": 1,
+        "key_skills": [
+          "Accounting",
+          "Financial Analysis",
+          "Oracle E-Business Suite",
+          "Payroll Processing"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Oracle E-Business Suite experience"
+            ],
+            "gaps": [
+              "Lack of integration development experience",
+              "No exposure to Oracle Integration Cloud",
+              "Limited technical expertise"
+            ],
+            "summary": "Manuela has some experience with Oracle E-Business Suite, but lacks the technical expertise and integration development experience required for the role."
+          },
+          "job_b": {
+            "score": 60,
+            "fit": false,
+            "strengths": [
+              "Oracle E-Business Suite experience",
+              "Financial analysis skills"
+            ],
+            "gaps": [
+              "Limited experience as a Business Systems Analyst",
+              "No experience with EBS upgrade cycles"
+            ],
+            "summary": "Manuela has some relevant experience with Oracle E-Business Suite and financial analysis, but lacks the specific experience and skills required for a Business Systems Analyst role."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 2,
+        "contact_note": "Manuela may be a good candidate for future opportunities, but requires additional training and experience to be considered for these roles.",
+        "candidate_id": "candidate-16"
+      },
+      {
+        "candidate_name": "Beatriz Otero Sandoval",
+        "location": "Montevideo, Uruguay",
+        "current_title": "ERP Business Analyst",
+        "years_experience": 3,
+        "key_skills": [
+          "Customer Service",
+          "Project Management",
+          "Sales"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Bilingual proficiency",
+              "Customer Service experience"
+            ],
+            "gaps": [
+              "Lack of Oracle EBS experience",
+              "No integration development experience",
+              "No technical expertise in Oracle Integration Cloud, SOA, or WebLogic"
+            ],
+            "summary": "Beatriz lacks the technical expertise and Oracle EBS experience required for the Integration Developer role, but has strong customer service skills."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Customer Service experience",
+              "Project Management skills",
+              "Bilingual proficiency"
+            ],
+            "gaps": [
+              "Limited Oracle EBS expertise",
+              "No experience with EBS upgrade cycles",
+              "No experience with JIRA, Confluence, or Salesforce"
+            ],
+            "summary": "Beatriz has some relevant skills for the Business Systems Analyst role, but lacks specific Oracle EBS expertise and experience with required tools and systems."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 2,
+        "contact_note": "Reach out to Beatriz to discuss potential training or development opportunities to fill the gaps in her skills and experience for either role.",
+        "candidate_id": "candidate-19"
+      },
+      {
+        "candidate_name": "Gonzalo Risso Trelles",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Head of Administration & Finance",
+        "years_experience": 8,
+        "key_skills": [
+          "Accounting",
+          "Oracle E-Business Suite",
+          "Financial Reporting",
+          "Team Leadership"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Oracle E-Business Suite knowledge"
+            ],
+            "gaps": [
+              "Lack of integration development experience",
+              "No exposure to Oracle Integration Cloud",
+              "Limited technical expertise"
+            ],
+            "summary": "Gonzalo has some knowledge of Oracle EBS, but lacks the technical expertise and integration development experience required for the role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Oracle E-Business Suite knowledge",
+              "Financial expertise"
+            ],
+            "gaps": [
+              "Limited experience as a Business Systems Analyst",
+              "No experience with EBS upgrade cycles",
+              "No experience with Agile/Sprint execution"
+            ],
+            "summary": "Gonzalo has some relevant skills, but lacks the specific experience and expertise required for the Business Systems Analyst role."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 1,
+        "contact_note": "Gonzalo may not be a strong fit for either role, but his Oracle EBS knowledge and financial expertise could be valuable in other contexts, so it's worth exploring potential opportunities.",
+        "candidate_id": "candidate-20"
+      },
+      {
+        "candidate_name": "Ximena Carballo Tabárez",
+        "location": "Uruguay",
+        "current_title": "Healthcare Commercial Representative",
+        "years_experience": 15,
+        "key_skills": [
+          "Oracle E-Business Suite",
+          "Logistics Management",
+          "SharePoint",
+          "Conflict Resolution",
+          "Product Marketing",
+          "Customer Relationship Management (CRM)",
+          "Process Improvement"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Strong problem-solving skills",
+              "Experience with customer relationship management"
+            ],
+            "gaps": [
+              "Lack of experience with Oracle Integration Cloud",
+              "No experience with SOA/WebLogic or Java",
+              "Limited understanding of Oracle R12 data model and base tables"
+            ],
+            "summary": "Ximena has strong problem-solving skills and experience with customer relationship management, but lacks the technical expertise required for the Integration Developer role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Experience with Oracle E-Business Suite",
+              "Strong communication and stakeholder management skills"
+            ],
+            "gaps": [
+              "Limited experience with EBS upgrade cycles",
+              "No experience with JIRA or Confluence",
+              "Limited understanding of Order-to-Cash and Procure-to-Pay processes"
+            ],
+            "summary": "Ximena has experience with Oracle E-Business Suite and strong communication skills, but lacks the functional expertise and technical skills required for the Business Systems Analyst role."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 1,
+        "contact_note": "Ximena may not be a strong fit for either role, but her transferable skills and experience with Oracle E-Business Suite make her worth considering for future opportunities.",
+        "candidate_id": "candidate-21"
+      },
+      {
+        "candidate_name": "Adriana Vidal Cuevas",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Treasury Analyst",
+        "years_experience": 5,
+        "key_skills": [
+          "Oracle E-Business Suite",
+          "SAP Business One",
+          "Accounting",
+          "Finance"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Basic knowledge of Oracle E-Business Suite"
+            ],
+            "gaps": [
+              "Lack of experience in integration development",
+              "No exposure to Oracle Integration Cloud",
+              "Limited technical expertise"
+            ],
+            "summary": "Adriana has basic knowledge of Oracle E-Business Suite, but lacks experience in integration development and technical expertise required for the role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Basic knowledge of Oracle E-Business Suite",
+              "Experience in accounting and finance"
+            ],
+            "gaps": [
+              "Lack of experience as a Business Systems Analyst",
+              "Limited knowledge of EBS functional areas",
+              "No experience with EBS upgrade cycles"
+            ],
+            "summary": "Adriana has basic knowledge of Oracle E-Business Suite and experience in accounting and finance, but lacks experience as a Business Systems Analyst and knowledge of EBS functional areas."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 1,
+        "contact_note": "Adriana may not be a strong fit for either role, but her basic knowledge of Oracle E-Business Suite and experience in accounting and finance could be worth exploring further.",
+        "candidate_id": "candidate-23"
+      },
+      {
+        "candidate_name": "Esteban Vargas Galarza",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Accounting Specialist",
+        "years_experience": 10,
+        "key_skills": [
+          "Acumatica ERP",
+          "Microsoft Excel",
+          "Oracle E-Business Suite"
+        ],
+        "languages": [
+          "Spanish",
+          "English",
+          "Portuguese"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Basic understanding of Oracle E-Business Suite"
+            ],
+            "gaps": [
+              "Lack of experience in integration development",
+              "No experience with Oracle Integration Cloud",
+              "Limited technical expertise"
+            ],
+            "summary": "Esteban has a basic understanding of Oracle E-Business Suite, but lacks experience in integration development and technical expertise required for the role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Experience with Oracle E-Business Suite",
+              "Accounting background"
+            ],
+            "gaps": [
+              "Limited experience with EBS upgrade cycles",
+              "No experience with JIRA, Confluence, or other required tools"
+            ],
+            "summary": "Esteban has experience with Oracle E-Business Suite and an accounting background, but lacks experience with EBS upgrade cycles and other required tools."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 1,
+        "contact_note": "Esteban may not be a strong fit for either role, but could be considered for an entry-level position or training program to develop necessary skills.",
+        "candidate_id": "candidate-24"
+      },
+      {
+        "candidate_name": "Romina Pintado Echeverría",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Customer Service Representative",
+        "years_experience": 6,
+        "key_skills": [
+          "Customer Service",
+          "Microsoft Excel",
+          "Microsoft Office",
+          "Oracle E-Business Suite",
+          "ServiceNow"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Bilingual proficiency",
+              "Basic understanding of Oracle E-Business Suite"
+            ],
+            "gaps": [
+              "Lack of integration development experience",
+              "No experience with Oracle Integration Cloud",
+              "Limited technical expertise"
+            ],
+            "summary": "Romina lacks the required technical expertise and experience in integration development, making her a poor fit for this role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Bilingual proficiency",
+              "Customer service experience",
+              "Basic understanding of Oracle E-Business Suite"
+            ],
+            "gaps": [
+              "Limited experience as a Business Systems Analyst",
+              "No experience with EBS upgrade cycles",
+              "Limited functional expertise in Order-to-Cash, Procure-to-Pay, and Financials"
+            ],
+            "summary": "While Romina has some relevant skills, her lack of experience as a Business Systems Analyst and limited functional expertise make her a poor fit for this role."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 1,
+        "contact_note": "Romina may not be a strong fit for either role, but her bilingual proficiency and basic understanding of Oracle E-Business Suite could make her a potential candidate for future opportunities with additional training and experience.",
+        "candidate_id": "candidate-25"
+      },
+      {
+        "candidate_name": "Mariana Acuña Espinosa",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Office Administrative Assistant",
+        "years_experience": 8,
+        "key_skills": [
+          "Administration",
+          "Microsoft Excel",
+          "Oracle E-Business Suite",
+          "Customer Service"
+        ],
+        "languages": [
+          "Spanish"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Basic knowledge of Oracle E-Business Suite"
+            ],
+            "gaps": [
+              "Lack of integration development experience",
+              "No exposure to Oracle Integration Cloud",
+              "Limited technical expertise"
+            ],
+            "summary": "Mariana lacks the required technical expertise and experience in integration development, making her a poor fit for this role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Basic knowledge of Oracle E-Business Suite",
+              "Administrative experience"
+            ],
+            "gaps": [
+              "Limited Oracle EBS R12 expertise",
+              "No experience with EBS upgrade cycles",
+              "Lack of business systems analysis skills"
+            ],
+            "summary": "While Mariana has some administrative experience and basic knowledge of Oracle E-Business Suite, she lacks the required expertise and experience in business systems analysis and Oracle EBS R12."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 1,
+        "contact_note": "Mariana may not be a strong fit for either role, but her basic knowledge of Oracle E-Business Suite could be a starting point for further discussion and potential training or development opportunities.",
+        "candidate_id": "candidate-27"
+      },
+      {
+        "candidate_name": "Daniela Larrañaga Pose",
+        "location": "Montevideo, Uruguay",
+        "current_title": "Account Analyst",
+        "years_experience": 4,
+        "key_skills": [
+          "Oracle E-Business Suite",
+          "SAP",
+          "Power Query"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Basic knowledge of Oracle E-Business Suite"
+            ],
+            "gaps": [
+              "Lack of experience in integration development",
+              "No exposure to Oracle Integration Cloud",
+              "Limited technical expertise"
+            ],
+            "summary": "Daniela lacks the required technical expertise and experience in integration development, making her a poor fit for this role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Basic knowledge of Oracle E-Business Suite",
+              "Experience with accounting systems"
+            ],
+            "gaps": [
+              "Limited experience in Business Systems Analysis",
+              "No experience with EBS upgrade cycles",
+              "Limited functional expertise in Order-to-Cash and Procure-to-Pay"
+            ],
+            "summary": "While Daniela has some basic knowledge of Oracle E-Business Suite, she lacks the required experience and expertise in Business Systems Analysis, making her a poor fit for this role."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 1,
+        "contact_note": "Daniela may not be a strong fit for either role, but her basic knowledge of Oracle E-Business Suite and experience with accounting systems could make her a potential candidate for entry-level positions or training programs.",
+        "candidate_id": "candidate-29"
+      },
+      {
+        "candidate_name": "Aarav Krishnan Sharma",
+        "location": "Punta del Este, Uruguay",
+        "current_title": "Técnico superior en Diseño de productos / Visual Merchandiser",
+        "years_experience": 11,
+        "key_skills": [
+          "Business Analysis",
+          "Team Leadership",
+          "Event Organization",
+          "3D Printing"
+        ],
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "scores": {
+          "job_a": {
+            "score": 20,
+            "fit": false,
+            "strengths": [
+              "Strong problem-solving skills",
+              "Ability to manage multiple priorities"
+            ],
+            "gaps": [
+              "Lack of experience with Oracle EBS",
+              "No exposure to Oracle Integration Cloud",
+              "No knowledge of Java, JSON, Python, or Unix Shell scripting"
+            ],
+            "summary": "Aarav lacks the necessary technical expertise and experience with Oracle EBS and integration development, making him a poor fit for this role."
+          },
+          "job_b": {
+            "score": 40,
+            "fit": false,
+            "strengths": [
+              "Business analysis experience",
+              "Team leadership skills",
+              "Bilingual proficiency"
+            ],
+            "gaps": [
+              "Limited experience with Oracle EBS R12",
+              "No experience with EBS upgrade cycles",
+              "No knowledge of Order-to-Cash, Procure-to-Pay, or Financials modules"
+            ],
+            "summary": "Aarav has some relevant experience in business analysis, but lacks the specific Oracle EBS expertise and experience required for this role."
+          }
+        },
+        "overall_fit": "neither",
+        "priority_rank_hint": 1,
+        "contact_note": "Aarav may not be a strong fit for either role, but his business analysis experience and bilingual proficiency make him worth considering for other opportunities.",
+        "candidate_id": "candidate-30"
+      }
+    ]
+  }
+}
